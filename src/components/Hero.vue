@@ -6,7 +6,7 @@
 
   <div class="max-w-2xl"> 
        
-   <h1 class="text-5xl font-extrabold mb-6"> BUILD YOUR DREAM WEB PROJECT</h1>
+   <h1 class="text-5xl font-extrabold mb-6"> BUILD AND BUILD</h1>
         
     
       <p class="text-lg mb-8 text-gray-100">Learn model development with full stack courses hands-on projects, and expert guidance. Start building real applications today!
